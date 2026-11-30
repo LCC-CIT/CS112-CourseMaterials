@@ -41,13 +41,13 @@ By the end of this week you will be able to:
     - [Academic Advising](https://www.lanecc.edu/advising)
     - [Registration](https://my.lanecc.edu/StudentRegistrationSsb/ssb/registration)
 - **Last Day for Submissions**: Any late assignment submissions are due by the end of the day on 12/7, Monday of next week (finals week).
-- Anything else?
 
 ## Things to Do This Week
 
 Due this Sunday, 12/6:
 
-- Project 4, a custom chatbot.
+- Elements of AI Ch. 6 Exercises.
+- Project 4, Gemini Notebook.
 - Forum post with questions, answers and comments for online students
   (Part of your participation grade).
 - No quiz this week.
@@ -59,9 +59,9 @@ Final quiz next week:
 - The final quiz will be given:
   - In the classroom at the normal time on Tuesday, 12/8.
     And
-  - In Instructional Testing Services on Saturday 12/5, Monday 12/7 and Tuesday 12/8.
-    Check the [ITS web site](https://www.lanecc.edu/get-support/academic-support/instructional-testing-services) for the hours they are open.
-    Note that ITS is not open on Sunday.
+    Online from home or any location Saturday 12/5 through Tuesday 12/8.
+    You are on your honor not to use any resources other than your one page of notes.
+    Do not use the internet, AI, or help from another person.
 
 
 
