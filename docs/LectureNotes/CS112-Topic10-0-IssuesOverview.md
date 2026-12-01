@@ -66,10 +66,12 @@ Final quiz next week:
   - In the classroom at the normal time on Tuesday, 12/8.
     And  
   - Online from home or any location Saturday 12/5 through Tuesday 12/8.
-    You are on your honor not to use any resources other than your one page of notes.
-    Do not use the internet, AI, or help from another person.
+    *You are on your honor not to use any resources other than your one page of notes.*
+    *Do not use the internet, AI, or help from another person.*
+  
+  
 
-
+![Week10-F2026-27](Images/Week10-F2026-27.jpg)
 
 
 
