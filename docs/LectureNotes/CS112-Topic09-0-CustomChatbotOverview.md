@@ -49,7 +49,7 @@ Due this Sunday, 11/29:
 
 Due next week:
 
-- Project 4, a custom chatbot, due Sunday, 12/6.
+- Project 4, a Gemini Notebook, due Sunday, 12/6.
 
 
 

@@ -53,7 +53,8 @@ author: Brian Bird
 Due this Sunday, 12/6:
 
 - Elements of AI Ch. 6 Exercises.
-- Project 4, Gemini Notebook.
+- Project 4, a Gemini Notebook.  
+  Post a link to your notebook in the discussion forum for this project.
 - Forum post with questions, answers and comments for online students
   (Part of your participation grade).
 - No quiz this week.
