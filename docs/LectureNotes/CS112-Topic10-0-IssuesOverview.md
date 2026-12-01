@@ -23,24 +23,30 @@ author: Brian Bird
 
 ## This Week's Learning Objectives
 
-By the end of this week you will be able to:
-
-- Describe social and ethical issues raised by AI, such as bias, privacy, jobs, and misinformation.
-- Discuss who is responsible when an AI system causes harm.
-- Review the main ideas of the whole course in preparation for the final.
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 3em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">By the end of this week you will be able to:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Describe social and ethical issues raised by AI, such as bias, privacy, jobs, and misinformation.</li>
+      <li>Discuss who is responsible when an AI system causes harm.</li>
+      <li>Review the main ideas of the whole course in preparation for the final.</li>
+    </ul>
+  </div>
+  <figure style="flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="Images/RobotHoldingAIforGoodSign.jpeg" alt="An illustration of a friendly robot holding a sign that says AI for Good" width="200" style="display: block;">
+    <figcaption style="font-size: 0.85em; text-align: center;">Imaginary robot by B. Bird using Dall-E 3</figcaption>
+  </figure>
+</div>
 
 ## Announcements
 
-- **RegFest**: Tuesday, Dec. 1, from 9 a.m.&ndash;2 p.m. on the first floor of Building 1 (Admissions 102). This event is designed for students:
-
-  - who have not yet registered for the upcoming term  
-    and/or
-  - those needing assistance with Financial Aid, Advising, or Student Accounts (Bursar).
-  - Relevant links:
-    - Winter 2027 Class Schedule
-    - [Academic Advising](https://www.lanecc.edu/advising)
-    - [Registration](https://my.lanecc.edu/StudentRegistrationSsb/ssb/registration)
-- **Last Day for Submissions**: Any late assignment submissions are due by the end of the day on 12/7, Monday of next week (finals week).
+- **Drop-in Winter Reg Fest** on Tuesday, Dec. 1 from 9am&ndash;2pm in Building 1, Admissions 102.
+  Get help with admissions, financial aid, academic advising and registration.
+  Plan to arrive before 1pm.
+- **Register for Winter term** (if you haven't already): See [Registration, Schedules, and the Academic Calendar](https://www.lanecc.edu/programs-academics/registration-schedules-and-academic-calendar) for more information and registration links,
+  or get help from [Academic Advising](https://www.lanecc.edu/advising).
+- **Last day for submissions**: Any late assignment submissions are due by the end of the day on <u>Tuesday, 12/8</u> of next week (finals week).
+- **Take care of yourself during finals**: The [Mental Health and Wellness Center (MHWC)](https://www.lanecc.edu/get-support/health-wellness/mental-health-wellness-center) is there to support LCC students.
 
 ## Things to Do This Week
 
@@ -58,10 +64,12 @@ Final quiz next week:
 - Take the practice final.
 - The final quiz will be given:
   - In the classroom at the normal time on Tuesday, 12/8.
-    And
-    Online from home or any location Saturday 12/5 through Tuesday 12/8.
+    And  
+  - Online from home or any location Saturday 12/5 through Tuesday 12/8.
     You are on your honor not to use any resources other than your one page of notes.
     Do not use the internet, AI, or help from another person.
+
+
 
 
 
