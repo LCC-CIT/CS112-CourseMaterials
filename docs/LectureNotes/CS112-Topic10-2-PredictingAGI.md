@@ -91,40 +91,42 @@ One way to compare AI with the human brain is by raw computing speed: how many o
 
 The estimates cover a wide range because they multiply together several numbers that are each uncertain:
 
-- **The number of synapses**: 86 billion neurons with 1,000 to 10,000 connections each is roughly 100 trillion to 860 trillion synapses.
-- **How often neurons fire**: Neurons *can* fire up to about 200 times a second, but on average most fire only about once a second or less. The brain doesn't have enough energy to run all its neurons at full speed.
-- **How much computing each synapse event is worth**: If each signal crossing a synapse counts as one operation, you get the low end of the range. If the chemistry inside synapses and neurons does important computing too, each event could be worth many operations.
+- **The number of synapses**: 86 billion neurons with 1,000 to 10,000 connections each is roughly 1<u>00 trillion to 860 trillion synapses</u>. The number of synapses in the brain is roughly comparable to the number of parameters in an ANN.
+- **How often neurons fire**: Neurons *can* fire up to about 200 times a second, but on average most fire only about once a second or less. The brain doesn't have enough energy to run all its neurons at full speed. In fact, the brain's energy budget means that only about 1% (860 million) of the neurons in the cortex can be highly active at the same time ([Lennie, 2003](https://doi.org/10.1016/S0960-9822(03)00135-0)).
+- **How much computing each synapse event is worth**: If each signal crossing a synapse counts as one operation, you get the low end of the range. If the chemistry inside synapses and neurons does important computing too, <u>each event could be worth many operations</u>.
 
 This is why the high end of the range isn't a good estimate. It assumes that neurons fire much more often than they really do, and that each synapse event needs many operations.
 
 Other challenges:
 
 - Different Architectures:
-  Biological neurons and digital processors operate fundamentally differently. The brain excels at massively parallel processing, pattern recognition, and adaptability, while computers are optimized for linear and high-speed calculations.
+  Biological neurons and digital processors operate fundamentally differently. The brain excels at <u>massively parallel processing</u>, pattern recognition, and adaptability, while computers are optimized for <u>sequential</u> and high-speed calculations.
 - Analog vs. Digital:
   The brain processes information in an analog-like, probabilistic manner, while computers are digital and deterministic. Defining “operation” in the context of the brain isn’t straightforward. Neural spikes, synaptic events, or high-level cognitive processes may all be considered operations, but they differ vastly in complexity.
 
 #### Context with Modern AI Hardware
 
 - NVIDIA’s B200 GPU, widely used in AI data centers today, can perform about 4,500 TOPs (using 8-bit numbers) for specialized tasks like deep learning, but it uses about 1,000 watts of power. GPUs are still far behind the brain in terms of generality and efficiency.
-- The fastest supercomputers, such as El Capitan, reach more than an exaflop (10<sup>18</sup> operations per second), but they use tens of megawatts of power, compared to the brain's 20 watts.
+- The fastest supercomputers, such as El Capitan[^1], reach more than an exaflop (10<sup>18</sup> operations per second), but they use tens of megawatts of power, compared to the brain's 20 watts.
+
+[^1]: El Capitan is owned by the U.S. Department of Energy and is at Lawrence Livermore National Laboratory in Livermore, California, where it is used mainly for nuclear weapons research.
 
 #### Conclusion: Brain vs. AI Hardware
 
-The human brain’s computing power is probably about 1,000 TOPs, and possibly up to 100,000 TOPs. By the best guess, a single B200 GPU already matches the brain’s raw computing speed, which shows that raw speed isn’t what’s holding AI back. The brain’s qualitative capabilities, adaptability, and energy efficiency far surpass those of current artificial systems. These differences highlight the significant challenges in replicating human cognition through AI.
+The human brain’s computing power is probably about 1,000 TOPs, and possibly up to 100,000 TOPs. A single B200 GPU <u>probably already matches the brain’s raw computing speed</u>, which shows that raw speed isn’t what’s holding AI back. <u>The brain’s qualitative capabilities, adaptability, and energy efficiency far surpass those of current AI systems.</u> These differences highlight the significant challenges in replicating human cognition through AI.
 
 ### Training Compute and Model Size
 
 Two other common measures describe how big a model is:
 
-- **Training compute**: The total number of calculations used to train a model, measured in FLOP (floating-point operations). The largest models are now trained with more than 10<sup>26</sup> FLOP. According to [Epoch AI](https://epoch.ai/trends), the compute used to train the largest models has grown about 4 to 5 times every year since 2010.
+- **Training compute**: The <u>total number of calculations used to train a model</u>, measured in FLOP (floating-point operations). The largest models are now trained with more than 10<sup>26</sup> FLOP. According to [Epoch AI](https://epoch.ai/trends), the compute used to train the largest models has grown about 4 to 5 times every year since 2010.
 - **Parameters**: The number of weights in the neural network. GPT-2 (2019) had 1.5 billion parameters. Today's largest models are estimated to have trillions.
 
 Researchers discovered **scaling laws** ([Kaplan et al., 2020](https://arxiv.org/abs/2001.08361)): when you train a bigger model on more data with more compute, its performance gets better in a predictable way. This is a big reason why AI companies are building such huge data centers, and why many people expect AI to keep improving.
 
-But scaling has **diminishing returns**. Each time you multiply the training compute by 10, the model improves by about the same *amount*, so every step forward costs about 10 times as much as the last one. There are other limits too:
+But scaling has **diminishing returns**. Making a model 10 times better takes far more than 10 times the compute. Instead, each time you multiply the training compute by 10, the model gets better by only about the same fixed *amount*. For example, suppose 10 times more compute lowers the model's error by one step. To get the next step of the same size, you need 100 times the original compute, and the step after that needs 1,000 times. Each step forward costs about 10 times as much as the last one.:
 
-- **Data**: Bigger models need more training data. Researchers found that many early LLMs were too big for the amount of data they were trained on, and that a smaller model trained on more data can do better for the same cost ([Hoffmann et al., 2022](https://arxiv.org/abs/2203.15556)). But AI companies have already used most of the high-quality text on the internet, and [Epoch AI estimates](https://arxiv.org/abs/2211.04325) that the supply of public human-written text will be used up sometime between 2026 and 2032.
+- **Data**: Bigger models need more training data. Researchers found that many early LLMs were too big for the amount of data they were trained on, and that a smaller model trained on more data can do better for the same cost ([Hoffmann et al., 2022](https://arxiv.org/abs/2203.15556)). But AI companies <u>have already used most of the high-quality text</u> on the internet, and [Epoch AI estimates](https://arxiv.org/abs/2211.04325) that the supply of public human-written text will be used up sometime between 2026 and 2032.
 - **Cost and power**: Training the largest models costs billions of dollars and needs as much electricity as a small city.
 
 Because of these limits, AI companies have turned to other ways to make models smarter, not just bigger. For example, *reasoning models* (starting with OpenAI's o1 in 2024) spend more computing time "thinking" through a problem step by step before they answer, and they are trained with reinforcement learning to solve problems that have clear right answers, like math and coding problems.
