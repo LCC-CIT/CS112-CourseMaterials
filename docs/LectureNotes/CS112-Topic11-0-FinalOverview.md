@@ -23,18 +23,6 @@ author: Brian Bird
 
 
 
-## From Your Instructor
-
-This is the last week of class and it's time to finish up the last project (see the due dates below) as well as study for the final quiz (see the dates the practice final will be open.)
-
-I am still way behind on grading but now that I'm done preparing new course materials and done being sick (I hope), I will be grading like crazy until it's all done. The college's deadline for me to submit grades is Tuesday, Dec. 15, but I hope to be done before then.
-
-Note that the last date to submit any assignments is Dec. 8, Tuesday of next week. No assignments will be accepted after that date.
-
-I hope you all finish well and have enjoyed learning how to use AI. I look forward to seeing all of your Gemini Notebook projects!
-
-
-
 ## This Week's Learning Objectives
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 3em;">
