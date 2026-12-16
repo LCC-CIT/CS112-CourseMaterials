@@ -27,7 +27,9 @@ Each member of each team will do research on the way AI is used in the career ar
 - Team name
 - AI assistants used
 
+### Collaboration
 
+- Who contributed what
 
 ### Citations
 
